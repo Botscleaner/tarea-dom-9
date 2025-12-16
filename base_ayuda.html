@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea JS DOM y Eventos</title>
+    <style>
+        .parrafo {
+            margin: 5px 0;
+        }
+        .titulo-imagen {
+            font-size: 1.2em;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        #contenedor-titulo-imagen,
+        #contenedor-imagen {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span id="mi-span">Texto en un span</span>
+    </header>
+
+    <h2>Subtítulo 1</h2>
+    <h2 id="subtitulo-a-eliminar">Subtítulo 2</h2>
+
+    <p class="parrafo">Párrafo 1</p>
+    <p class="parrafo">Párrafo 2</p>
+    <p class="parrafo">Párrafo 3</p>
+
+    <button id="btn-saludar">Saludar</button>
+    <div id="div-saludar" style="padding:10px; background:#ddd; margin-top:10px;">
+        Haz clic aquí para saludar
+    </div>
+
+    <div style="margin-top: 15px;">
+        <label>Password: </label>
+        <input type="text" id="input-password-check" placeholder="Escribe tu contraseña">
+    </div>
+
+    <form id="formulario-login" style="margin-top: 15px;">
+        <label>Usuario: </label>
+        <input type="text" name="user" id="input-user" placeholder="Usuario">
+
+        <label>Contraseña: </label>
+        <input type="password" name="password" id="input-password" placeholder="Contraseña">
+
+        <button type="submit">Ingresar</button>
+    </form>
+
+    <div id="contenedor-titulo-imagen"></div>
+    <div id="contenedor-imagen"></div>
+
+    <script src="DOM.js"></script>
+</body>
+</html>
